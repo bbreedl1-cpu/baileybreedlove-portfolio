@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View StagePass concert details, dates, venue information, and ticket options.">
+  <title>StagePass | Concert Information</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="concertinfo.css">
+</head>
+
+<body data-page="concert-info">
+  <header class="site-header">
+    <a class="brand" href="index.html">stagepass</a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a class="nav-link active" href="index.html">Home</a>
+      <a class="nav-link" href="index.html#events">Events</a>
+      <a class="nav-link" href="ticket.html">Tickets</a>
+      <a class="nav-link" href="feedback.html">Feedback</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="account-link" href="#account">Account</a>
+      <label class="theme-control">
+        <span class="theme-label">Dark Mode</span>
+        <input class="theme-checkbox" type="checkbox" aria-label="Toggle dark mode">
+        <span class="theme-switch" aria-hidden="true"></span>
+      </label>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">☰</button>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a class="mobile-link active" href="index.html">Home</a>
+      <a class="mobile-link" href="ticket.html">Tickets</a>
+      <a class="mobile-link" href="feedback.html">Feedback</a>
+      <a class="mobile-link" href="index.html#account">Account</a>
+    </nav>
+    </header>
+    <main class="home-main">
+
+        <section class="artist-banner">
+            <div class="banner-background">
+                <img 
+                src="assets/tame-impala.svg"
+                alt="Artist banner"
+                class="artist-image"
+                width="1280" height="720"
+                fetchpriority="high" decoding="async"
+                />
+            </div>
+            <div class="banner-overlay"></div>
+            <div class="banner-info">
+                <div class="banner-actions">
+                    <span class="badge">Verified Event</span>
+                </div>
+                <h1 class="artist-name">Tame Impala</h1>
+                <p class="artist-genre">Genre: Psychedelic Pop</p>
+            </div>
+        </section>
+
+        <section class="concert-dates" id="concert-dates">
+            <h2 class="title">
+                <span>Events</span>
+                <span>Upcoming Dates</span>
+            </h2>
+
+            <div class="concert-cards">
+     
+                <div class="concert-item">
+                    <div class="date-box" style="background: var(--badge-date-bg)">
+                        <span class="date">August 1st, 2026</span>
+                    </div>
+                    <span class="day-time">
+                        <span class="day">Saturday</span>
+                        <span class="time">7:00pm</span>
+                    </span>
+                    <h3 class="location-venue">Charlotte, NC - Spectrum Center</h3>
+                    <p class="concert-name">Tame Imapala: Deadbeat</p> 
+                    <div class="action-button">
+                        <a  class="btn-primary" href="selection.html">Get Tickets →</a>
+                    </div>
+                </div>
+
+                <div class="concert-item">
+                    <div class="date-box" style="background: var(--badge-date-bg)">
+                        <span class="date">August 8th, 2026</span>
+                    </div>
+                    <span class="day-time">
+                        <span class="day">Saturday</span>
+                        <span class="time">7:00pm</span>
+                    </span>
+                    <h3 class="location-venue">Atlanta, GA - State Farm Arena</h3>
+                    <p class="concert-name">Tame Imapala: Deadbeat</p> 
+                    <div class="action-button">
+                        <a  class="btn-primary" href="selection.html">Get Tickets →</a>
+                    </div>
+                </div>
+
+                <div class="concert-item">
+                    <div class="date-box" style="background: var(--badge-date-bg)">
+                        <span class="date">August 15th, 2026</span>
+                    </div>
+                    <span class="day-time">
+                        <span class="day">Saturday</span>
+                        <span class="time">7:00pm</span>
+                    </span>
+                    <h3 class="location-venue">Tampa, FL - Amalie Arena</h3>
+                    <p class="concert-name">Tame Imapala: Deadbeat</p> 
+                    <div class="action-button">
+                        <a  class="btn-primary" href="selection.html">Get Tickets →</a>
+                    </div>
+                </div>
+
+                <div class="concert-item">
+                    <div class="date-box" style="background: var(--badge-date-bg)">
+                        <span class="date">August 22nd, 2026</span>
+                    </div>
+                    <span class="day-time">
+                        <span class="day">Saturday</span>
+                        <span class="time">7:00pm</span>
+                    </span>
+                    <h3 class="location-venue">Austin, TX - Frank Erwin Center</h3>
+                    <p class="concert-name">Tame Imapala: Deadbeat</p> 
+                    <div class="action-button">
+                        <a  class="btn-primary" href="selection.html">Get Tickets →</a>
+                    </div>
+                </div>
+
+                <div class="concert-item">
+                    <div class="date-box" style="background: var(--badge-date-bg)">
+                        <span class="date">August 29th, 2026</span>
+                    </div>
+                    <span class="day-time">
+                        <span class="day">Saturday</span>
+                        <span class="time">7:00pm</span>
+                    </span>
+                    <h3 class="location-venue">Phoenix, AZ - Jobing Arena</h3>
+                    <p class="concert-name">Tame Imapala: Deadbeat</p> 
+                    <div class="action-button">
+                        <a  class="btn-primary" href="selection.html">Get Tickets →</a>
+                    </div>
+                </div>
+
+                <div class="concert-item">
+                    <div class="date-box" style="background: var(--badge-date-bg)">
+                        <span class="date">September 5th, 2026</span>
+                    </div>
+                    <span class="day-time">
+                        <span class="day">Saturday</span>
+                        <span class="time">7:00pm</span>
+                    </span>
+                    <h3 class="location-venue">Denver, CO - Delta Center</h3>
+                    <p class="concert-name">Tame Imapala: Deadbeat</p> 
+                    <div class="action-button">
+                        <a  class="btn-primary" href="selection.html">Get Tickets →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="experience-section">
+            <section class="experience-banner">
+                <div class="experience-banner-content">
+                    <h2>Enhance Your Concert Experience</h2>
+                    <p>Discover exclusive experiences that take your concert to the next level. From VIP packages to backstage access, find the perfect way to enjoy your favorite artists.</p>
+                </div>
+            </section>
+            <section class="experience-list">
+                    <div class="experience-card">
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=800&q=75" 
+                        alt="VIP Package" class="experience-image" width="800" height="533" loading="lazy" decoding="async">
+                        <h3>VIP Package</h3>
+                        <p>Get the ultimate concert experience with premium seating, exclusive merchandise, and a meet-and-greet with the artist.</p>
+                    </div>
+
+                    <div class="experience-card">
+                        <img src="https://i.pinimg.com/736x/d0/e7/0f/d0e70f831fab45345b0bee22c8bc5ec8.jpg" 
+                        alt="Backstage Access" class="experience-image" width="736" height="490" loading="lazy" decoding="async">
+                        <h3>Backstage Access</h3>
+                        <p>Go behind the scenes and see what happens before the show. Enjoy a guided tour of the backstage area and meet the crew.</p>
+                    </div>
+
+                    <div class="experience-card">
+                        <img src="https://i.pinimg.com/736x/91/98/24/919824541404c31996433e13da87b663.jpg" 
+                        alt="Premium Parking" class="experience-image" width="736" height="490" loading="lazy" decoding="async">
+                        <h3>Premium Parking</h3>
+                        <p>Get the best parking experience with premium spots, easy access, and convenient location.</p>
+                    </div>
+            </section>
+        </div>
+
+        <section class="artist-bio">
+            <div class="bio-content">
+                <div class="bio-left">
+                    <h3 class="title">Tame Impala</h3>
+                    <p>Tame Impala is the psychedelic music project of Australian singer and multi-instrumentalist Kevin Parker. In the recording studio, Parker writes, records, performs, and 
+                        produces the project's music. As a touring act, Tame Impala consists of Parker (vocals, guitar, synthesiser), 
+                        Dominic Simper (guitar, synthesiser), Jay Watson (synthesiser, vocals, guitar), Cam Avery (bass guitar, vocals, synthesiser), 
+                        Julien Barbagallo (drums, vocals), and James Ireland (guitar, synthesiser). The group has a close affiliation with fellow 
+                        Australian psychedelic rock band Pond, sharing members and collaborators, including Watson, Ireland, and formerly Nick Allbrook. 
+                        Originally signed to Modular Recordings, Tame Impala signed in 2015 to Interscope Records in the United States and Fiction 
+                        Records in the United Kingdom.</p>
+                </div>
+                <div class="bio-right">
+                    <img 
+                        src="https://i.pinimg.com/736x/cc/30/64/cc3064a72ff13c91053eb7d9305b2a1c.jpg"
+                        alt="Artist Image"
+                        width="736" height="736" loading="lazy" decoding="async"
+                    />
+                </div>
+            </div>
+        </section>
+
+    </main>
+  <footer class="site-footer">
+    <span>StagePass</span>
+    <span>Interaction Design Prototype · 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

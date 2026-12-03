@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Review delivery, payment, and order details before confirming a StagePass ticket purchase.">
+  <title>StagePass | Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="checkout">
+  <header class="site-header">
+    <a class="brand" href="index.html">stagepass</a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="index.html#events">Events</a>
+      <a class="nav-link" href="ticket.html">Tickets</a>
+      <a class="nav-link" href="feedback.html">Feedback</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="account-link" href="index.html#account">Account</a>
+      <label class="theme-control">
+        <span class="theme-label">Dark Mode</span>
+        <input class="theme-checkbox" type="checkbox" aria-label="Toggle dark mode">
+        <span class="theme-switch" aria-hidden="true"></span>
+      </label>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">☰</button>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a class="mobile-link" href="index.html">Home</a>
+      <a class="mobile-link" href="index.html#events">Events</a>
+      <a class="mobile-link" href="ticket.html">Tickets</a>
+      <a class="mobile-link" href="feedback.html">Feedback</a>
+      <a class="mobile-link" href="index.html#account">Account</a>
+    </nav>
+  </header>
+
+  <main class="checkout-page">
+    <section class="event-banner">
+      <div>
+        <h1 data-event-field="name">Tame Impala</h1>
+        <p data-event-field="tour">DEADBEAT Tour</p>
+        <p data-event-field="venue">Spectrum Center · Charlotte, NC</p>
+      </div>
+      <div class="event-date">
+        <strong data-event-field="dateShort">Aug 1</strong>
+        <span data-event-field="dateTime">2026 · 8:00 PM</span>
+      </div>
+    </section>
+
+    <section class="checkout-shell" id="checkout-shell">
+      <div class="checkout-title-row">
+        <div>
+          <p class="eyebrow">Secure checkout</p>
+          <h2>Checkout</h2>
+        </div>
+        <p class="checkout-note">Your tickets are being held while you complete checkout.</p>
+      </div>
+
+      <div class="checkout-grid">
+        <form class="checkout-panel payment-panel" id="checkout-form">
+          <fieldset class="checkout-group">
+            <legend>Delivery Method</legend>
+            <div class="option-grid">
+              <button class="choice-button selected" type="button" data-choice-group="delivery" aria-pressed="true">Mobile Ticket</button>
+              <button class="choice-button" type="button" data-choice-group="delivery" aria-pressed="false">Email</button>
+            </div>
+            <div class="delivery-contact" id="delivery-contact">
+              <label for="delivery-phone" id="delivery-phone-label">Mobile phone number</label>
+              <input id="delivery-phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(123) 456-7890" aria-describedby="delivery-phone-error">
+              <p class="field-error" id="delivery-phone-error" aria-live="polite"></p>
+
+              <label for="delivery-email" id="delivery-email-label" hidden>Email address</label>
+              <input id="delivery-email" type="email" autocomplete="email" inputmode="email" placeholder="you@example.com" aria-describedby="delivery-email-error" hidden>
+              <p class="field-error" id="delivery-email-error" aria-live="polite" hidden></p>
+            </div>
+          </fieldset>
+
+          <fieldset class="checkout-group">
+            <legend>Payment Method</legend>
+            <div class="option-grid">
+              <button class="choice-button selected" type="button" data-choice-group="payment" aria-pressed="true">Credit Card</button>
+              <button class="choice-button" type="button" data-choice-group="payment" aria-pressed="false">PayPal</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="checkout-group payment-fields">
+            <legend>Payment Information</legend>
+            <label>
+              <span>Card number</span>
+              <input id="card-number" type="text" inputmode="numeric" autocomplete="cc-number" placeholder="Any digits (demo only)" aria-describedby="card-number-error">
+              <p class="field-error" id="card-number-error" aria-live="polite"></p>
+            </label>
+            <div class="payment-row">
+              <label>
+                <span>Expiration</span>
+                <input id="card-expiry" type="text" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY" maxlength="5" aria-describedby="card-expiry-error">
+                <p class="field-error" id="card-expiry-error" aria-live="polite"></p>
+              </label>
+              <label>
+                <span>CVV</span>
+                <input id="card-cvv" type="password" inputmode="numeric" autocomplete="cc-csc" placeholder="XXX" maxlength="4" aria-describedby="card-cvv-error">
+                <p class="field-error" id="card-cvv-error" aria-live="polite"></p>
+              </label>
+            </div>
+          </fieldset>
+        </form>
+
+        <section class="experience-panel">
+          <h3>Add Event Extras</h3>
+          <div class="parking-options">
+            <h4>Premium Parking</h4>
+            <p class="parking-price">$49.99</p>
+            <p class="parking-note">Get the best parking experience with premium spots, easy access, and convenient location.</p>
+            <div class="btn">
+              <button class="add-parking" type="button">Add to Order</button>
+            </div>
+          </div>
+          <div class="vip-options">
+            <h4>VIP Package</h4>
+            <p class="vip-price">$99.00</p>
+            <p class="vip-note">Get the ultimate concert experience with premium seating, exclusive merchandise, and a meet-and-greet with the artist.</p>
+            <div class="btn">
+              <button class="add-vip" type="button">Add to Order</button>
+            </div>
+          </div>
+          <div class="backstage-options">
+            <h4>Backstage Access</h4>
+            <p class="backstage-price">$129.00</p>
+            <p class="backstage-note">Go behind the scenes and see what happens before the show. Enjoy a guided tour of the backstage area and meet the crew.</p>
+            <div class="btn">
+              <button class="add-backstage" type="button">Add to Order</button>
+            </div>
+          </div>
+        </section>
+
+        <aside class="checkout-panel summary-panel">
+          <h3>Order Summary</h3>
+          <div class="summary-event">
+            <div>
+              <strong data-event-field="name">Tame Impala</strong>
+              <span data-event-field="seatSummary">Section 114 · Row K</span>
+            </div>
+            <span data-event-field="ticketCount">2 Tickets</span>
+          </div>
+
+          <div class="price-row">
+            <span>Tickets</span>
+            <strong data-event-field="ticketPrice">$146.00</strong>
+          </div>
+          <div id="extras-summary-container"></div>
+          <div class="price-row muted-row">
+            <span>Fees</span>
+            <span data-event-field="fees">$22.00</span>
+          </div>
+          
+          <div class="price-row total-row">
+            <span>Total</span>
+            <strong data-event-field="totalPrice">$168.00</strong>
+          </div>
+
+          <div class="timer-card">
+            <div>
+              <span>Time Remaining</span>
+              <strong id="checkout-timer">09:32</strong>
+            </div>
+            <button class="timer-button" id="add-minute" type="button">+1 Minute</button>
+          </div>
+
+          <button class="primary-button confirm-button" id="confirm-purchase" type="button">Confirm Purchase</button>
+          <p class="form-message" id="form-message" role="status"></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="processing-state" id="processing-state" hidden aria-live="polite">
+      <div class="processing-card">
+        <div class="processing-icon">SP</div>
+        <h2>Processing your purchase...</h2>
+        <p>Please keep this page open.</p>
+        <div class="progress-track" id="purchase-progress" role="progressbar" aria-label="Purchase progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <strong id="progress-label">25%</strong>
+      </div>
+    </section>
+
+    <section class="confirmation-state" id="confirmation-state" hidden>
+      <div class="confirmation-card">
+        <div class="success-mark">✓</div>
+        <h2>Payment Confirmed</h2>
+        <p>Your StagePass purchase is complete.</p>
+        <strong data-event-field="confirmationLabel">Tame Impala · DEADBEAT Tour</strong>
+        <div class="confirmation-actions">
+          <a class="primary-button" href="ticket.html" id="view-tickets">View My Tickets</a>
+          <a class="secondary-button" href="index.html">Back to Home</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>StagePass</span>
+    <span>Interaction Design Prototype · 2026</span>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobile quick navigation">
+    <a href="index.html" class="bottom-nav-link" data-nav="home"><span class="bottom-nav-icon" aria-hidden="true">⌂</span><span>Home</span></a>
+    <a href="index.html#events" class="bottom-nav-link" data-nav="events"><span class="bottom-nav-icon" aria-hidden="true">⌕</span><span>Explore</span></a>
+    <a href="ticket.html" class="bottom-nav-link" data-nav="ticket"><span class="bottom-nav-icon" aria-hidden="true">▤</span><span>Tickets</span></a>
+    <a href="index.html#account" class="bottom-nav-link" data-nav="account"><span class="bottom-nav-icon" aria-hidden="true">◯</span><span>Account</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

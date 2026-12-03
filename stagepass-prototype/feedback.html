@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Share feedback about the StagePass ticketing prototype experience.">
+  <title>StagePass | Feedback</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="feedback">
+  <header class="site-header">
+    <a class="brand" href="index.html">stagepass</a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="index.html#events">Events</a>
+      <a class="nav-link" href="ticket.html">Tickets</a>
+      <a class="nav-link active" href="feedback.html" aria-current="page">Feedback</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="account-link" href="index.html#account">Account</a>
+      <label class="theme-control">
+        <span class="theme-label">Dark Mode</span>
+        <input class="theme-checkbox" type="checkbox" aria-label="Toggle dark mode">
+        <span class="theme-switch" aria-hidden="true"></span>
+      </label>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">☰</button>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a class="mobile-link" href="index.html">Home</a>
+      <a class="mobile-link" href="index.html#events">Events</a>
+      <a class="mobile-link" href="ticket.html">Tickets</a>
+      <a class="mobile-link active" href="feedback.html" aria-current="page">Feedback</a>
+      <a class="mobile-link" href="index.html#account">Account</a>
+    </nav>
+  </header>
+
+  <main class="feedback-page">
+    <section class="feedback-shell" aria-labelledby="feedback-title">
+      <div class="feedback-intro">
+        <p class="eyebrow">Help us improve</p>
+        <h1 id="feedback-title">Tell us about your experience</h1>
+        <p>How did your StagePass ticket-buying experience go?</p>
+      </div>
+
+      <section class="feedback-card">
+        <form id="feedback-form" class="feedback-form" novalidate>
+          <fieldset class="feedback-fieldset" id="feedback-rating-fieldset">
+            <legend>How easy was the website to use?</legend>
+            <p class="feedback-help">Choose one rating from 1 (difficult) to 5 (easy).</p>
+
+            <div class="rating-options" role="radiogroup" aria-label="Website ease rating">
+              <label class="rating-option">
+                <input type="radio" name="rating" value="1" required>
+                <span class="rating-number">1</span>
+                <span class="rating-caption">Difficult</span>
+              </label>
+              <label class="rating-option">
+                <input type="radio" name="rating" value="2">
+                <span class="rating-number">2</span>
+                <span class="rating-caption">Hard</span>
+              </label>
+              <label class="rating-option">
+                <input type="radio" name="rating" value="3">
+                <span class="rating-number">3</span>
+                <span class="rating-caption">Okay</span>
+              </label>
+              <label class="rating-option">
+                <input type="radio" name="rating" value="4">
+                <span class="rating-number">4</span>
+                <span class="rating-caption">Good</span>
+              </label>
+              <label class="rating-option">
+                <input type="radio" name="rating" value="5">
+                <span class="rating-number">5</span>
+                <span class="rating-caption">Easy</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="feedback-text-group">
+            <div class="feedback-label-row">
+              <label for="feedback-positive">What worked well?</label>
+              <span class="character-count"><span id="positive-count">0</span>/300</span>
+            </div>
+            <textarea id="feedback-positive" rows="4" maxlength="300" placeholder="Tell us what you liked..."></textarea>
+          </div>
+
+          <div class="feedback-text-group">
+            <div class="feedback-label-row">
+              <label for="feedback-improve">What should we improve?</label>
+              <span class="character-count"><span id="improve-count">0</span>/300</span>
+            </div>
+            <textarea id="feedback-improve" rows="4" maxlength="300" placeholder="Tell us what could be better..."></textarea>
+          </div>
+
+          <p class="form-message feedback-message" id="feedback-message" aria-live="polite"></p>
+
+          <button class="primary-button feedback-submit" id="feedback-submit" type="submit">
+            <span class="button-label">Submit feedback</span>
+            <span class="button-spinner" aria-hidden="true" hidden></span>
+          </button>
+        </form>
+
+        <div class="feedback-history-actions">
+          <button class="secondary-button" id="toggle-feedback-history" type="button" aria-expanded="false" aria-controls="feedback-history">Previous Feedback</button>
+          <button class="secondary-button" id="edit-feedback-button" type="button" aria-expanded="false" aria-controls="feedback-history">Edit Feedback</button>
+        </div>
+        <section class="feedback-history" id="feedback-history" hidden aria-labelledby="feedback-history-title">
+          <h2 id="feedback-history-title">Previous Feedback</h2>
+          <p class="feedback-help">Feedback saved in this browser. Other visitors cannot see it without a server/database.</p>
+          <div id="feedback-history-list" aria-live="polite"></div>
+        </section>
+
+        <section class="feedback-thanks" id="feedback-thanks" hidden role="status" aria-live="polite">
+          <div class="feedback-success-mark" aria-hidden="true">✓</div>
+          <h2>Thank you for your feedback!</h2>
+          <p>Your response was saved in this browser for the class prototype.</p>
+          <a class="secondary-button" href="index.html">Return home</a>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>StagePass</span>
+    <span>Interaction Design Prototype · 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="enhancements.js"></script>
+</body>
+</html>

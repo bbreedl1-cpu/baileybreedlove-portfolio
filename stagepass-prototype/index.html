@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StagePass helps users discover events, choose tickets, and manage purchases in an interactive ticketing prototype.">
+  <title>stagepass | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html">stagepass</a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a class="nav-link active" href="index.html" aria-current="page">Home</a>
+      <a class="nav-link" href="#events">Events</a>
+      <a class="nav-link" href="ticket.html">Tickets</a>
+      <a class="nav-link" href="feedback.html">Feedback</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="account-link" href="#account">Account</a>
+      <label class="theme-control">
+        <span class="theme-label">Dark Mode</span>
+        <input class="theme-checkbox" type="checkbox" aria-label="Toggle dark mode">
+        <span class="theme-switch" aria-hidden="true"></span>
+      </label>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">☰</button>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a class="mobile-link active" href="index.html">Home</a>
+      <a class="mobile-link" href="#events">Events</a>
+      <a class="mobile-link" href="ticket.html">Tickets</a>
+      <a class="mobile-link" href="feedback.html">Feedback</a>
+      <a class="mobile-link" href="#account">Account</a>
+    </nav>
+  </header>
+
+  <main class="home-main">
+    <section class="discovery-section" aria-label="Find events">
+
+      <div class="search-row">
+        <label class="search-box location-box">
+          <span class="search-icon" aria-hidden="true">⌖</span>
+          <span class="sr-only">City or ZIP code</span>
+          <input id="location-input" type="text" value="Charlotte, NC" aria-label="City or ZIP code">
+        </label>
+
+        <div class="event-search-wrap" id="event-search-wrap">
+          <label class="search-box event-search-box" for="event-search">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="sr-only">Search artists, tours, events or venues</span>
+            <input
+              id="event-search"
+              type="search"
+              role="combobox"
+              placeholder="Search artists, tours, events or venues..."
+              aria-label="Search artists, tours, events or venues"
+              aria-autocomplete="list"
+              aria-controls="search-suggestions"
+              aria-expanded="false"
+              autocomplete="off"
+            >
+          </label>
+
+          <div
+            class="search-suggestions"
+            id="search-suggestions"
+            role="listbox"
+            aria-label="Search suggestions"
+            aria-live="polite"
+            hidden
+          ></div>
+        </div>
+        <div class="category-filter-wrap" id="category-filter-wrap">
+          <button class="secondary-button filter-toggle" id="category-filter-toggle" type="button" aria-expanded="false" aria-controls="category-filter-options">☷ Filter</button>
+      <div class="category-strip" id="category-filter-options" role="group" aria-label="Event categories">
+        <button class="category-pill active" type="button" data-category="all" aria-pressed="true">Featured</button>
+        <button class="category-pill" type="button" data-category="theater" aria-pressed="false">Arts &amp; Theater</button>
+        <button class="category-pill" type="button" data-category="sports" aria-pressed="false">Sports</button>
+        <button class="category-pill" type="button" data-category="comedy" aria-pressed="false">Comedy</button>
+      </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="events-section" id="events">
+      <div class="section-heading-row">
+        <div>
+          <p class="eyebrow">StagePass picks</p>
+          <h1>Trending near you</h1>
+        </div>
+        <p class="section-copy">Find concerts and events around Charlotte.</p>
+      </div>
+
+      <div class="event-grid" id="event-grid">
+        <a class="event-card featured-card" href="concertinfo.html?event=don-toliver" data-event-name="Don Toliver" data-category="music">
+          <img src="https://i.scdn.co/image/ab6761610000e5ebeb63bf6379a9ea8453a30020" alt="Don Toliver" loading="eager" data-fallback="assets/don-toliver.svg">
+          <div class="event-card-overlay">
+            <span class="event-type">Hip Hop</span>
+            <h2>Don Toliver</h2>
+            <p>Octane Tour</p>
+          </div>
+        </a>
+
+        <a class="event-card" href="concertinfo.html?event=tame-impala" data-event-name="Tame Impala" data-category="music">
+          <img src="https://radiantefm.s3.us-west-2.amazonaws.com/2022/10/tame-impala.jpg" alt="Tame Impala" loading="lazy" data-fallback="assets/tame-impala.svg">
+          <div class="event-card-overlay">
+            <span class="event-type">Psychedelic Pop</span>
+            <h2>Tame Impala</h2>
+            <p>Deadbeat Tour</p>
+          </div>
+        </a>
+
+        <a class="event-card" href="concertinfo.html?event=olivia-rodrigo" data-event-name="Olivia Rodrigo" data-category="music">
+          <img src="https://mikiki.ismcdn.jp/mwimgs/0/9/-/img_097790a5f76dbc250dcb07a892c9b521638301.jpg" alt="Olivia Rodrigo" loading="lazy" data-fallback="assets/olivia-rodrigo.svg">
+          <div class="event-card-overlay">
+            <span class="event-type">Pop</span>
+            <h2>Olivia Rodrigo</h2>
+            <p>Live in Charlotte</p>
+          </div>
+        </a>
+
+        <a class="event-card" href="concertinfo.html?event=the-weeknd" data-event-name="The Weeknd" data-category="music">
+          <img src="https://www.republicrecords.com/cdn/shop/files/TheWeeknd-Edit.jpg?v=1746649811&amp;width=2752" alt="The Weeknd" loading="lazy" data-fallback="assets/the-weeknd.svg">
+          <div class="event-card-overlay">
+            <span class="event-type">R&amp;B</span>
+            <h2>The Weeknd</h2>
+            <p>After Hours Til Dawn</p>
+          </div>
+        </a>
+
+        <a class="event-card" href="concertinfo.html?event=all-time-low" data-event-name="All Time Low" data-category="music">
+          <img src="https://files.kerrang.com/production/images/All-Time-Low-pink-header-Jimmy-Fontaine.jpg?auto=compress&amp;fit=max&amp;w=3840" alt="All Time Low" loading="lazy" data-fallback="assets/all-time-low.svg">
+          <div class="event-card-overlay">
+            <span class="event-type">Alternative</span>
+            <h2>All Time Low</h2>
+            <p>Everyone's Talking!</p>
+          </div>
+        </a>
+
+        <a class="event-card" href="concertinfo.html?event=hamilton" data-event-name="Hamilton" data-category="theater" hidden>
+          <img src="https://i.pinimg.com/736x/1c/b7/e0/1cb7e0e5fee5c94b47d5b24c118dca37.jpg" alt="Hamilton" loading="lazy" data-fallback="assets/hamilton.svg">
+          <div class="event-card-overlay">
+            <span class="event-type">Theater</span>
+            <h2>Hamilton</h2>
+            <p>Broadway Show</p>
+          </div>
+        </a>
+
+        <a class="event-card" href="concertinfo.html?event=panthers-game" data-event-name="panthers-game" data-category="sports" hidden>
+          <img src="https://i.pinimg.com/1200x/39/e2/d1/39e2d1511919a396049bd6943afacae1.jpg" alt="Carolina Panthers" loading="lazy" data-fallback="assets/carolina-panthers.svg">
+          <div class="event-card-overlay">
+            <span class="event-type">Sports</span>
+            <h2>Carolina Panthers</h2>
+            <p>NFL Game</p>
+          </div>
+        </a>
+
+        <a class="event-card" href="concertinfo.html?event=josh-johnson" data-event-name="josh-johnson" data-category="comedy" hidden>
+          <img src="https://i.pinimg.com/1200x/13/07/2a/13072a31331238ef05178cf96271c021.jpg" alt="Josh Johnson" loading="lazy" data-fallback="assets/josh-johnson.svg">
+          <div class="event-card-overlay">
+            <span class="event-type">Comedy</span>
+            <h2>Josh Johnson</h2>
+            <p>Comedy Tour</p>
+          </div>
+        </a>
+
+      </div>
+
+      <p class="empty-results" id="empty-results" hidden>No matching events were found.</p>
+    </section>
+
+    <section class="feedback-section" id="feedback">
+      <div class="feedback-content">
+        <p class="eyebrow">Help us improve</p>
+        <h2>Tell us about your experience</h2>
+        <p>stagepass is a class prototype. Feedback helps us improve the next version.</p>
+      </div>
+      <a class="secondary-button" href="feedback.html">Give Feedback</a>
+    </section>
+
+    <section class="account-section" id="account" aria-label="Account">
+      <h2>Your stagepass account</h2>
+      <p>Account features are represented in this prototype but are not connected to a real ticketing service.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>stagepass</span>
+    <span>Interaction Design Prototype · 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

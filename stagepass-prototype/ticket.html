@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View and manage purchased StagePass tickets, including transfer, resale, and refund options.">
+  <title>StagePass | My Tickets</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="tickets">
+  <header class="site-header">
+    <a class="brand" href="index.html">stagepass</a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="index.html#events">Events</a>
+      <a class="nav-link active" href="ticket.html" aria-current="page">Tickets</a>
+      <a class="nav-link" href="feedback.html">Feedback</a>
+    </nav>
+    <div class="header-actions">
+      <a class="account-link" href="index.html#account">Account</a>
+      <label class="theme-control">
+        <span class="theme-label">Dark Mode</span>
+        <input class="theme-checkbox" type="checkbox" aria-label="Toggle dark mode">
+        <span class="theme-switch" aria-hidden="true"></span>
+      </label>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">☰</button>
+    </div>
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <a class="mobile-link" href="index.html">Home</a>
+      <a class="mobile-link" href="index.html#events">Events</a>
+      <a class="mobile-link active" href="ticket.html" aria-current="page">Tickets</a>
+      <a class="mobile-link" href="feedback.html">Feedback</a>
+      <a class="mobile-link" href="index.html#account">Account</a>
+    </nav>
+  </header>
+
+  <main class="ticket-page ticket-hub-page">
+    <section class="ticket-empty" id="ticket-empty" hidden>
+      <h1>No tickets yet</h1>
+      <p>Tickets you buy will show up here.</p>
+      <a class="primary-button" href="index.html#events">Browse events</a>
+    </section>
+
+    <section id="ticket-overview" class="ticket-overview" hidden aria-labelledby="my-tickets-heading">
+      <div class="ticket-page-heading">
+        <div>
+          <p class="eyebrow">Your events</p>
+          <h1 id="my-tickets-heading">My Tickets</h1>
+          <p>Select an event to view barcodes, seats, venue information, refunds, and resale options.</p>
+        </div>
+      </div>
+      <div class="ticket-event-list" id="ticket-event-list"></div>
+    </section>
+
+    <section id="ticket-detail" class="ticket-detail" hidden aria-labelledby="ticket-detail-title">
+      <button class="ticket-back-button" id="ticket-back-button" type="button">← My Tickets</button>
+      <div id="ticket-detail-header"></div>
+      <div class="ticket-detail-grid">
+        <section class="ticket-detail-main" aria-labelledby="ticket-detail-title">
+          <div class="ticket-detail-section-heading">
+            <div>
+              <p class="eyebrow">Mobile tickets</p>
+              <h2 id="ticket-detail-title">Your Tickets</h2>
+            </div>
+            <span id="ticket-count-label" class="ticket-count-label"></span>
+          </div>
+
+          <div class="ticket-carousel-controls" id="ticket-carousel-controls">
+            <button class="secondary-button compact-button" id="ticket-prev" type="button">← Previous</button>
+            <strong id="ticket-position" aria-live="polite">Ticket 1 of 1</strong>
+            <button class="secondary-button compact-button" id="ticket-next" type="button">Next →</button>
+          </div>
+
+          <div class="ticket-carousel" id="ticket-carousel" role="group" tabindex="0" aria-label="Purchased tickets"></div>
+        </section>
+
+        <aside class="ticket-detail-side" aria-label="Ticket actions">
+          <section class="ticket-action-rail" id="ticket-actions-panel"></section>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>StagePass</span>
+    <span>Interaction Design Prototype · 2026</span>
+  </footer>
+
+  <nav class="bottom-nav" aria-label="Mobile quick navigation">
+    <a href="index.html" class="bottom-nav-link" data-nav="home"><span class="bottom-nav-icon" aria-hidden="true">⌂</span><span>Home</span></a>
+    <a href="index.html#events" class="bottom-nav-link" data-nav="events"><span class="bottom-nav-icon" aria-hidden="true">⌕</span><span>Explore</span></a>
+    <a href="ticket.html" class="bottom-nav-link active" data-nav="ticket" aria-current="page"><span class="bottom-nav-icon" aria-hidden="true">▤</span><span>Tickets</span></a>
+    <a href="index.html#account" class="bottom-nav-link" data-nav="account"><span class="bottom-nav-icon" aria-hidden="true">◯</span><span>Account</span></a>
+  </nav>
+
+  <script src="script.js"></script>
+  <script src="tickets.js"></script>
+</body>
+</html>
